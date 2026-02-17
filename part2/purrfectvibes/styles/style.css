@@ -1,0 +1,147 @@
+body {
+    width: 960px;
+    max-width: 100%;
+    margin: 20px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 2em; /* double-spaced */
+}
+
+img {
+    width: 100%;
+}
+
+nav ul {
+    list-style: none; 
+}
+
+nav ul li a.active {
+    color: #222E50; 
+}
+
+
+h2, h4, h5, h6 {
+    /* color: #222E50;  */
+    background-color: #EFEFEF; 
+    border: 2px solid #222E50;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+h2 {
+    color: #B3679B;
+}
+
+a {
+    color: #B3679B;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+
+.feature {
+    width: 33%;
+    border: 2px solid #222E50;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+.feature span.title {
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table td {
+    padding: 20px;
+}
+
+table td:first-child {
+    background-color: #f2f2f2;
+}
+
+table tr:nth-child(even) td {
+  background-color: transparent !important;
+  background: none !important;
+}
+
+
+
+.feature-container {
+    background-color: #f7f4f4;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#cat-care {
+    text-align: center;
+    font-weight: bold;    
+}
+
+#quizzes {
+    text-align: center;
+    font-weight: bold;    
+}
+
+#community {
+    text-align: center;
+    font-weight: bold;    
+}
+
+.feature-container img {
+    width: 300px;
+    border-radius: 20px;
+    display: block;  
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a[href="#top"] {
+    text-align: right;
+}
+
+
+.community div {
+    width: 33%;
+    border: 2px solid #222E50;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.community div h3 {
+    border-top: 5px solid;
+    padding-left: 10px;
+}
+
+.community div:nth-child(1) h3 {
+    border-color: #7CA982;
+}
+
+.community div:nth-child(2) h3 {
+    border-color: #E6A563;
+}
+
+.community div:nth-child(3) h3 {
+    border-color: #B36793;
+}
+
+.community p {
+    margin: 10px 0;
+}
+
+
+
